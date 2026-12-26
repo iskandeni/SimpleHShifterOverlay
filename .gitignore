@@ -1,0 +1,38 @@
+# Build outputs
+build/
+out/
+cmake-build-*/
+
+# Local CMake / clangd files
+CMakeUserPresets.json
+compile_commands.json
+
+# IDE & Editor
+.vs/
+.vscode/
+.idea/
+.clangd/
+.cache/
+
+# Compiled binaries & archives (uploaded separately in GitHub Releases)
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.obj
+*.o
+*.ilk
+*.zip
+*.7z
+*.scs
+
+# Runtime plugin data
+config/
+logs/
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
