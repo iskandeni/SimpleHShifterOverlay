@@ -34,11 +34,8 @@ Hopefully this plugin makes your driving experience more enjoyable. Updates will
 
 ## Preview
 
-<!-- Upload 2 images to screenshots/preview-1.png and screenshots/preview-2.png, then uncomment below -->
-<!--
-![Single-Gate Layout Preview](screenshots/preview-1.png)
-![Range Layout Preview](screenshots/preview-2.png)
--->
+![Overlay Preview](screenshots/preview-1.png)
+![Setting Preview](screenshots/preview-2.png)
 
 ## Features
 
