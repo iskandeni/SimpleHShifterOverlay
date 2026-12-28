@@ -35,7 +35,8 @@ Hopefully this plugin makes your driving experience more enjoyable. Updates will
 ## Preview
 
 ![Overlay Preview](screenshots/preview-1.png)
-![Setting Preview](screenshots/preview-2.png)
+
+![Settings Preview](screenshots/preview-2.png)
 
 ## Features
 
@@ -55,7 +56,7 @@ Based on testing, the requirements are straightforward:
 - **Game:** Euro Truck Simulator 2 *(tested on **1.62**)*
 - **Framework:** [SPF Framework](https://github.com/TrackAndTruckDevs/SPF-Framework) **v1.2.8** or newer
 
-Other game versions or input setups are untested—feel free to try them.
+Other game versions, ATS, or other input setups are untested—feel free to try them.
 
 ## Installation
 
@@ -95,7 +96,7 @@ Press **`Delete`** while driving to open the **SPF Framework** menu, then select
 | **Vertical Position (Y)** | `400 px` | `0 – 2160 px` | Distance from the top edge of the screen (automatically clamped inside your viewport). |
 | **Width** | `220 px` | `100 – 600 px` | Overlay width in pixels (auto-adjusted when switching layouts). |
 | **Height** | `160 px` | `80 – 500 px` | Overlay height in pixels (auto-adjusted when switching layouts). |
-| **Shifter Layout** | `6s_1` | 15 presets | Selects the H-shifter gear pattern. Match this with your vehicle's transmission. |
+| **Shifter Layout** | `6S \| MB G60-6 / G85-6` | 15 presets | Selects the H-shifter gear pattern. Match this with your vehicle's transmission. |
 | **Background Opacity** | `0.80` | `0.00 – 1.00` | Background transparency (`0.00` = transparent, `1.00` = opaque). |
 | **Border Radius** | `12 px` | `0 – 40 px` | Corner rounding of the overlay background in pixels. |
 | **Default** | Unchecked | Checkbox | Resets all settings above back to their default values. |
@@ -108,7 +109,7 @@ Press **`Delete`** while driving to open the **SPF Framework** menu, then select
 
 ## Supported Layouts
 
-> **Note:** Ignore the transmission brand/model name—any layout still works as long as the gear pattern matches what you use in game. If your preferred layout is missing, feel free to request it in **[Issues](https://github.com/iskandeni/SimpleHShifterOverlay/issues)**, or download the source code, edit, and build it yourself.
+> **Note:** Ignore the transmission brand/model name—any layout still works as long as the gear pattern matches what you use in-game. If your preferred layout is missing, feel free to request it in **[Issues](https://github.com/iskandeni/SimpleHShifterOverlay/issues)**, or download the source code, edit, and build it yourself.
 
 ### Single-Gate Layouts (5S / 6S / 7S)
 
@@ -159,7 +160,7 @@ Stacked rounded gear boxes (`High` on top, `Low` on bottom). The active range st
 - **Open Source:** The complete source code (`MyPlugin.cpp`, `CMakeLists.txt`, and build configuration) is publicly available in this repository—you are welcome to inspect it or compile the DLL yourself.
 - **VirusTotal Verification:** Prebuilt release archives include VirusTotal scan links and SHA-256 hashes on the **[Releases](https://github.com/iskandeni/SimpleHShifterOverlay/releases)** page.
 - **Zero External Activity:** The plugin makes no network requests, downloads no extra files, accesses no personal data, and never modifies ETS2 executables or save files.
-- **Windows SmartScreen / Browser Warnings:** Because prebuilt DLLs are distributed without a paid code-signing certificate, browsers or Windows SmartScreen may display an *"Unknown Publisher"* or *"commonly not downloaded"* warning. This is normal for unsigned indie plugins and does not indicate malware.
+- **Windows SmartScreen / Browser Warnings:** Because prebuilt DLLs are distributed without a paid code-signing certificate, browsers or Windows SmartScreen may display an *"Unknown Publisher"* or *"not commonly downloaded"* warning. This is normal for unsigned indie plugins and does not indicate malware.
 - **Official Downloads Only:** Always download compiled releases exclusively from this repository's official **[Releases](https://github.com/iskandeni/SimpleHShifterOverlay/releases)** page.
 
 ## Building from Source
@@ -188,12 +189,12 @@ Stacked rounded gear boxes (`High` on top, `Low` on bottom). The active range st
    build\plugins\SimpleHShifterOverlay\SimpleHShifterOverlay.dll
    ```
 
-*(Static MSVC runtime `/MT` is enabled by default in `CMakeLists.txt`. Preset configurations for Visual Studio, Ninja, and MinGW cross-compilation are also available in `CMakePresets.json`.)*
+*(Static MSVC runtime `/MT` is enabled by default in `CMakeLists.txt`. Preset configurations for Visual Studio, Ninja, and MinGW cross-compilation are also available in `CMakePresets.json`, which requires CMake 4.4+ when using `--preset`.)*
 
 ## License & Credits
 
 - **Plugin License:** Released under the **[MIT License](LICENSE)** — Copyright (c) 2026 Deni Iskandar.
-- **SPF Framework Headers:** The headers in `SPF_API/` are provided by **[SPF Framework (TrackAndTruckDevs)](https://github.com/TrackAndTruckDevs/SPF-Framework)** and remain subject to their respective license.
+- **SPF Framework Headers & Build Template:** The headers in `SPF_API/` and build template files (`CMakeLists.txt`, `CMakePresets.json`, `version.rc.in`, `cmake/toolchain-mingw.cmake`) are provided by **[SPF Framework (TrackAndTruckDevs)](https://github.com/TrackAndTruckDevs/SPF-Framework)** under the **Apache License 2.0** (see **[SPF_API/LICENSE](SPF_API/LICENSE)**).
 - **Bug Reports & Feedback:** Please open an issue on the **[Issues](https://github.com/iskandeni/SimpleHShifterOverlay/issues)** tab.
 
 ---
